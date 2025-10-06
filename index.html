@@ -3,24 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>ITF Simple Bank</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <nav>
         <p>68070220</p>
-        <h2>ITF Website</h2>
+        <h2>ITF Simple Bank</h2>
         <p>Week 14</p>
     </nav>
+
     <div class="container">
-        <div>
-            Enter number : <input type="number" id="myinput" value = "0">
-            <button onclick="add()"> +1 </button>
+        <div class="left">
+            <img src="OIP.webp" alt="Bank Logo" class="logo">
+            <h3>Welcome To ITF Simple Bank!</h3>
+            <section>
+                <h4>Account Overview</h4>
+                <p>ตรวจสอบยอดเงินและทำรายการฝาก-ถอน</p>
+            </section>
+
+            <section>
+                <h4>Balance Information</h4>
+                <label>Account Balance (USD)</label>
+                <input type="number" id="accountUSD" placeholder="ยอดเงินบัญชี (USD)">
+                <label>Cash Balance (THB)</label>
+                <input type="number" id="cashTHB" placeholder="ยอดเงินสด (THB)">
+                <button onclick="setBalance()">ตั้งค่า Balance</button>
+            </section>
+
+            <section>
+                <h4>Bank Operation</h4>
+                <label>ยอดเงินที่ต้องการทำรายการ</label>
+                <input type="number" id="amount" placeholder="จำนวนเงิน">
+                <div class="btn-group">
+                    <button onclick="deposit()">Deposit</button>
+                    <button onclick="withdraw()">Withdraw</button>
+                </div>
+            </section>
+
+            <section>
+                <h4>Currency Converter (ยังไม่ต้องใช้งาน)</h4>
+                <input type="number" placeholder="จำนวนเงิน">
+                <select>
+                    <option value="USD">USD</option>
+                    <option value="THB">THB</option>
+                </select>
+                <input type="text" placeholder="ผลลัพธ์การแปลงค่า" readonly>
+            </section>
         </div>
-        <div>
-            Right
+
+        <div class="right">
+            <h4>Transaction History</h4>
+            <textarea id="history" readonly placeholder="ประวัติการฝากถอนจะแสดงที่นี่..."></textarea>
         </div>
     </div>
+
     <script src="script.js"></script>
 </body>
 </html>

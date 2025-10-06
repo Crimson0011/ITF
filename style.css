@@ -1,15 +1,72 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f8f8f8;
+}
+
 nav {
-    background-color: aqua;
+    background-color: palevioletred;
+    color: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
-
-body {
-    margin: 0;
+    padding: 1rem 2rem;
+    font-weight: bold;
 }
 
 .container {
     display: grid;
-    grid-template-columns: 50% 50%;
+    grid-template-columns: 55% 45%;
+    gap: 20px;
+    padding: 20px;
+}
+
+.left, .right {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+    width: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+h3 {
+    text-align: center;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background-color: palevioletred;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #e0628e;
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+}
+
+textarea {
+    height: 250px;
+    resize: none;
+    background-color: #fafafa;
 }
